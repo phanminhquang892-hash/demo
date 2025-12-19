@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rạp phim PMQ</title>
+  <link rel="stylesheet" href="pmq.css">
+</head>
+<body>
+  <header class="pmq-top">
+    <div class="brand">Rạp phim <strong>PMQ</strong></div>
+    <div class="controls">
+      <input id="search" placeholder="Tìm phim theo tiêu đề...">
+      <select id="genreFilter">
+        <option value="all">Tất cả thể loại</option>
+      </select>
+      <select id="sortBy">
+        <option value="popular">Phổ biến</option>
+        <option value="newest">Mới nhất</option>
+        <option value="title">A → Z</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="pmq-container">
+    <section id="catalog" class="grid" aria-live="polite">
+      <!-- cards injected here -->
+    </section>
+
+    <nav class="pager" aria-label="Phân trang">
+      <button id="prevPage">‹ Trước</button>
+      <span id="pageInfo">1 / 1</span>
+      <button id="nextPage">Tiếp ›</button>
+    </nav>
+  </main>
+
+  <!-- Player modal -->
+  <div id="playerModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="closePlayer" class="close">✕</button>
+      <h2 id="playerTitle"></h2>
+      <video id="playerVideo" controls preload="metadata" width="100%">
+        <source id="playerSource" src="" type="video/mp4">
+        Trình duyệt không hỗ trợ thẻ video.
+      </video>
+      <p id="playerMeta" class="meta"></p>
+    </div>
+  </div>
+
+  <footer class="pmq-footer">© PMQ — Demo site. Nội dung mẫu, không phải dịch vụ phát trực tuyến thực.</footer>
+
+  <script src="pmq.js"></script>
+</body>
+</html>

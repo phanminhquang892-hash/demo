@@ -1,0 +1,26 @@
+/* PMQ - styles */
+:root{--bg:#0f1724;--card:#0b1220;--accent:#ff6b6b;--muted:#9aa4b2;--card-bg:#0f1724}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#071126,#071829);color:#e6eef6;min-height:100vh}
+.pmq-top{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+.brand{font-size:1.2rem}
+.brand strong{color:var(--accent)}
+.controls{display:flex;gap:10px;align-items:center}
+.controls input, .controls select{padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:#e6eef6}
+.pmq-container{max-width:1200px;margin:18px auto;padding:0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border-radius:10px;overflow:hidden;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+.poster{width:100%;height:105px;object-fit:cover;display:block}
+.card .info{padding:10px}
+.title{font-weight:600;margin:0;font-size:0.95rem}
+.meta{color:var(--muted);font-size:0.82rem;margin-top:6px}
+.pager{display:flex;gap:10px;align-items:center;justify-content:center;padding:18px}
+.pager button{padding:8px 12px;border-radius:8px;border:0;background:var(--accent);color:#041022;cursor:pointer}
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,0.6);visibility:hidden;opacity:0;transition:opacity .15s ease,visibility .15s}
+.modal[aria-hidden="false"]{visibility:visible;opacity:1}
+.modal-inner{background:#071226;padding:18px;border-radius:10px;max-width:900px;width:92%;box-shadow:0 14px 50px rgba(0,0,0,0.6);position:relative}
+.modal .close{position:absolute;right:14px;top:10px;border:0;background:transparent;color:#e6eef6;font-size:18px;cursor:pointer}
+.modal h2{margin:0 0 8px 0}
+.pmq-footer{text-align:center;color:var(--muted);padding:20px;margin-top:20px}
+@media (max-width:600px){.controls{flex-direction:column;align-items:stretch}.controls input{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.poster{height:90px}}
